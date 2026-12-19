@@ -5,6 +5,7 @@ import { ChangeEvent, useCallback, useEffect, useRef, useState, useSyncExternalS
 import gsap from "gsap";
 import { compressPhoto, fetchReportStatus, reportApiConfigured, requestReportUploads, uploadPresignedPost } from "@/lib/report-api";
 import { listQueuedReports, saveQueuedReport, updateQueuedReport, type QueuedReport, type ReportStatus } from "@/lib/report-queue";
+import { createReportId } from "@/lib/ids";
 import { LocationPicker } from "@/components/location-picker";
 import { FieldMap } from "@/components/field-map";
 
@@ -646,7 +647,7 @@ export default function Home() {
       const hasCoordinates = latitudeInput.trim() !== "" && longitudeInput.trim() !== "" &&
         Number.isFinite(latitude) && Number.isFinite(longitude) && Math.abs(latitude) <= 90 && Math.abs(longitude) <= 180;
       const record: QueuedReport = {
-        id: crypto.randomUUID(),
+        id: createReportId(),
         species: "Pending identification",
         note: note.trim().slice(0, 500),
         latitude: hasCoordinates ? latitude : undefined,
