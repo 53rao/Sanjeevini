@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-primary: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, "Times New Roman", serif;
+  --font-secondary: "Avenir Next", Avenir, "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-sans: var(--font-secondary);
+  --font-serif: var(--font-primary);
+}
+
+@layer base {
+  h1, h2, h3 {
+    font-family: var(--font-primary);
+  }
+}
+
+* { box-sizing: border-box; }
+html { min-height: 100%; scroll-behavior: smooth; }
+body {
+  min-height: 100dvh;
+  margin: 0;
+  background-color: #f3f5f2;
+  color: #181a16;
+  font-family: var(--font-secondary);
+  -webkit-font-smoothing: antialiased;
+}
+button, input, textarea { font: inherit; }
+button, a { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, input:focus-visible, textarea:focus-visible, a:focus-visible {
+  outline: 3px solid #2d7b1e;
+  outline-offset: 3px;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: rgba(24, 26, 22, 0.45);
+  backdrop-filter: blur(8px);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+@keyframes v2-scan-sweep {
+  0%, 100% { transform: translateY(0%); opacity: 0.55; }
+  50% { transform: translateY(155%); opacity: 0.9; }
+}
+
+.v2-scan-beam {
+  animation: v2-scan-sweep 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}

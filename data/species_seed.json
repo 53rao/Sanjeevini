@@ -1,0 +1,1507 @@
+[
+  {
+    "speciesId": "acacia_mearnsii",
+    "acceptedName": "Acacia mearnsii",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80518",
+      "listedName": "Acacia mearnsii De Wild.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Tree",
+        "nativeRange": "South-eastern Australia",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "achyranthes_aspera",
+    "acceptedName": "Achyranthes aspera",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "Forest Survey of India ISFR 2023",
+    "sources": [
+      "Forest Survey of India ISFR 2023"
+    ],
+    "griis": null,
+    "corpusStatus": "needs_review",
+    "regionalEvidence": [
+      {
+        "region": "Karnataka",
+        "risk": null,
+        "habit": "Herb",
+        "nativeRange": null,
+        "source": "Forest Survey of India ISFR 2023",
+        "year": 2023,
+        "sourceUrl": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf#page=176",
+        "estimatedExtentKm2": 101.14,
+        "note": "Listed by FSI as a major invasive species; GRIIS does not classify it as an invasive alien plant, so require local expert review before auto-verification"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "needs_local_expert_review"
+  },
+  {
+    "speciesId": "ageratina_adenophora",
+    "acceptedName": "Ageratina adenophora",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80570",
+      "listedName": "Ageratina adenophora (Spreng.) R.M.King & H.Rob.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Subshrub",
+        "nativeRange": "Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "ageratum_conyzoides",
+    "acceptedName": "Ageratum conyzoides",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80573",
+      "listedName": "Ageratum conyzoides L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Herb",
+        "nativeRange": "Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "alternanthera_bettzickiana",
+    "acceptedName": "Alternanthera bettzickiana",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80607",
+      "listedName": "Alternanthera bettzickiana (Regel) Voss",
+      "acceptedNameUsage": "Alternanthera ficoidea R.Br.",
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Herb",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "alternanthera_brasiliana",
+    "acceptedName": "Alternanthera brasiliana",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80608",
+      "listedName": "Alternanthera brasiliana (L.) Kuntze",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Subshrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "alternanthera_philoxeroides",
+    "acceptedName": "Alternanthera philoxeroides",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80612",
+      "listedName": "Alternanthera philoxeroides (Mart.) Griseb.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Herb",
+        "nativeRange": "South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "amaranthus_spinosus",
+    "acceptedName": "Amaranthus spinosus",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80622",
+      "listedName": "Amaranthus spinosus L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Herb",
+        "nativeRange": "South and Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "asclepias_curassavica",
+    "acceptedName": "Asclepias curassavica",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80704",
+      "listedName": "Asclepias curassavica L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Herb",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "cenchrus_polystachios",
+    "acceptedName": "Cenchrus polystachios",
+    "synonyms": [
+      "Pennisetum Polystachion",
+      "Pennisetum Polystachyum"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82027",
+      "listedName": "Pennisetum polystachyum (L.) Schult.",
+      "acceptedNameUsage": "Cenchrus polystachios (L.) Morrone",
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Herb (grass)",
+        "nativeRange": "Tropical Africa",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Accepted name from GRIIS; regional paper uses Pennisetum polystachion"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "centrosema_molle",
+    "acceptedName": "Centrosema molle",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80919",
+      "listedName": "Centrosema molle Mart. ex Benth.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Climber",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "cestrum_aurantiacum",
+    "acceptedName": "Cestrum aurantiacum",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80931",
+      "listedName": "Cestrum aurantiacum Lindl.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Shrub",
+        "nativeRange": "North and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "chromolaena_odorata",
+    "acceptedName": "Chromolaena odorata",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "Forest Survey of India ISFR 2023",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "80954",
+      "listedName": "Chromolaena odorata (L.) R.M.King & H.Rob.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Shrub",
+        "nativeRange": "Tropical and subtropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      },
+      {
+        "region": "Karnataka",
+        "risk": null,
+        "habit": "Shrub",
+        "nativeRange": null,
+        "source": "Forest Survey of India ISFR 2023",
+        "year": 2023,
+        "sourceUrl": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf#page=176",
+        "estimatedExtentKm2": 2499.34,
+        "note": "Estimated extent inside recorded forest area/green wash for the state; not district-specific"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "clidemia_hirta",
+    "acceptedName": "Clidemia hirta",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81004",
+      "listedName": "Clidemia hirta D.Don",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Shrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "erigeron_karvinskianus",
+    "acceptedName": "Erigeron karvinskianus",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81277",
+      "listedName": "Erigeron karvinskianus DC.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Herb",
+        "nativeRange": "South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "hyptis_capitata",
+    "acceptedName": "Hyptis capitata",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81545",
+      "listedName": "Hyptis capitata Jacq.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Herb",
+        "nativeRange": "Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "ipomoea_purpurea",
+    "acceptedName": "Ipomoea purpurea",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81580",
+      "listedName": "Ipomoea purpurea (L.) Roth",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Climber",
+        "nativeRange": "Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "jatropha_gossypiifolia",
+    "acceptedName": "Jatropha gossypiifolia",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81616",
+      "listedName": "Jatropha gossypiifolia L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Shrub",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "lantana_camara",
+    "acceptedName": "Lantana camara",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "Forest Survey of India ISFR 2023",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81662",
+      "listedName": "Lantana camara L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Shrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      },
+      {
+        "region": "Karnataka",
+        "risk": null,
+        "habit": "Shrub",
+        "nativeRange": null,
+        "source": "Forest Survey of India ISFR 2023",
+        "year": 2023,
+        "sourceUrl": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf#page=176",
+        "estimatedExtentKm2": 3190.36,
+        "note": "Estimated extent inside recorded forest area/green wash for the state; not district-specific"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "leucaena_leucocephala",
+    "acceptedName": "Leucaena leucocephala",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "KFRI forest survey",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81697",
+      "listedName": "Leucaena leucocephala (Lam.) de Wit",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Null",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "needs_review",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Tree",
+        "nativeRange": "Mexico and Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "maesopsis_eminii",
+    "acceptedName": "Maesopsis eminii",
+    "synonyms": [
+      "Measopsis Eminii"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81755",
+      "listedName": "Maesopsis eminii Engl.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Tree",
+        "nativeRange": "West and Central Africa",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Corrected typographic error in the paper's table"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "merremia_vitifolia",
+    "acceptedName": "Merremia vitifolia",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "KFRI forest survey",
+    "sources": [
+      "KFRI forest survey"
+    ],
+    "griis": null,
+    "corpusStatus": "needs_review",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Climber",
+        "nativeRange": "South Asia",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "mesosphaerum_suaveolens",
+    "acceptedName": "Mesosphaerum suaveolens",
+    "synonyms": [
+      "Hyptis Suaveolens"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81546",
+      "listedName": "Hyptis suaveolens (L.) Poit.",
+      "acceptedNameUsage": "Mesosphaerum suaveolens Kuntze",
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Subshrub",
+        "nativeRange": "Central and tropical South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Regional paper uses the synonym Hyptis suaveolens"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "mikania_micrantha",
+    "acceptedName": "Mikania micrantha",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81831",
+      "listedName": "Mikania micrantha Kunth",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Climber",
+        "nativeRange": "Tropical and subtropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "mimosa_diplotricha",
+    "acceptedName": "Mimosa diplotricha",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81836",
+      "listedName": "Mimosa diplotricha C.Wright ex Sauvalle",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Shrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Two varieties in the paper are consolidated to the GRIIS species-level accepted name"
+      },
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Shrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Two varieties in the paper are consolidated to the GRIIS species-level accepted name"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "mimosa_pudica",
+    "acceptedName": "Mimosa pudica",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81840",
+      "listedName": "Mimosa pudica L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Herb",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "mucuna_bracteata",
+    "acceptedName": "Mucuna bracteata",
+    "synonyms": [
+      "Mucuna Breacteata"
+    ],
+    "commonNames": [],
+    "source": "KFRI forest survey",
+    "sources": [
+      "KFRI forest survey"
+    ],
+    "griis": null,
+    "corpusStatus": "needs_review",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Climber",
+        "nativeRange": "South and South-east Asia",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Corrected typographic error in the paper's table"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "parthenium_hysterophorus",
+    "acceptedName": "Parthenium hysterophorus",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "81982",
+      "listedName": "Parthenium hysterophorus L.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Herb",
+        "nativeRange": "North and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "phytolacca_icosandra",
+    "acceptedName": "Phytolacca icosandra",
+    "synonyms": [
+      "Phytolacca Octandra"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82077",
+      "listedName": "Phytolacca octandra L.",
+      "acceptedNameUsage": "Phytolacca icosandra L.",
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Herb",
+        "nativeRange": "Central and tropical South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "Accepted name from GRIIS; regional paper uses Phytolacca octandra"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "prosopis_juliflora",
+    "acceptedName": "Prosopis juliflora",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82153",
+      "listedName": "Prosopis juliflora (Sw.) DC.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Tree",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "In Kerala, the paper reports it from Chinnar Wildlife Sanctuary"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "pueraria_phaseoloides",
+    "acceptedName": "Pueraria phaseoloides",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "KFRI forest survey",
+    "sources": [
+      "KFRI forest survey"
+    ],
+    "griis": null,
+    "corpusStatus": "needs_review",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Climber",
+        "nativeRange": "South and South-east Asia",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "senna_hirsuta",
+    "acceptedName": "Senna hirsuta",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82336",
+      "listedName": "Senna hirsuta (L.) H.S.Irwin & Barneby",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Shrub",
+        "nativeRange": "Central and South America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "senna_occidentalis",
+    "acceptedName": "Senna occidentalis",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82340",
+      "listedName": "Senna occidentalis (L.) Link",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Low",
+        "habit": "Shrub",
+        "nativeRange": "Tropical and subtropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "senna_spectabilis",
+    "acceptedName": "Senna spectabilis",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82347",
+      "listedName": "Senna spectabilis (DC.) H.S.Irwin & Barneby",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Tree",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "senna_tora",
+    "acceptedName": "Senna tora",
+    "synonyms": [
+      "Cassia Tora"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "Forest Survey of India ISFR 2023",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82350",
+      "listedName": "Senna tora (L.) Roxb.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Subshrub",
+        "nativeRange": "Asia and the Pacific",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      },
+      {
+        "region": "Karnataka",
+        "risk": null,
+        "habit": "Subshrub",
+        "nativeRange": null,
+        "source": "Forest Survey of India ISFR 2023",
+        "year": 2023,
+        "sourceUrl": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf#page=176",
+        "estimatedExtentKm2": 178.52,
+        "note": "Estimated extent inside recorded forest area/green wash for the state; not district-specific"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "sphagneticola_trilobata",
+    "acceptedName": "Sphagneticola trilobata",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82447",
+      "listedName": "Sphagneticola trilobata (L.) Pruski",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "High",
+        "habit": "Herb",
+        "nativeRange": "South America and West Indies",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "synedrella_nodiflora",
+    "acceptedName": "Synedrella nodiflora",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82493",
+      "listedName": "Synedrella nodiflora Gaertn.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Insignificant",
+        "habit": "Herb",
+        "nativeRange": "Tropical America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "tithonia_diversifolia",
+    "acceptedName": "Tithonia diversifolia",
+    "synonyms": [],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "KFRI forest survey"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82544",
+      "listedName": "Tithonia diversifolia A.Gray",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Kerala",
+        "risk": "Medium",
+        "habit": "Shrub",
+        "nativeRange": "Mexico and Central America",
+        "source": "KFRI forest survey",
+        "year": 2014,
+        "sourceUrl": "https://v1.wii.gov.in/images/images/documents/RTI/2021-22_Qtr-IV_RTI_91_Reply_TarikaJain_0007.pdf",
+        "note": "State-wide forest survey observations from 2012-2013"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  },
+  {
+    "speciesId": "vachellia_farnesiana",
+    "acceptedName": "Vachellia farnesiana",
+    "synonyms": [
+      "Acacia Farnesiana"
+    ],
+    "commonNames": [],
+    "source": "GRIIS India v1.6",
+    "sources": [
+      "GRIIS India v1.6",
+      "Forest Survey of India ISFR 2023"
+    ],
+    "griis": {
+      "dataset": "Global Register of Introduced and Invasive Species - India",
+      "version": "1.6",
+      "license": "CC BY 4.0",
+      "taxonId": "82594",
+      "listedName": "Vachellia farnesiana (L.) Wight & Arn.",
+      "acceptedNameUsage": null,
+      "invasiveStatus": "Invasive",
+      "url": "https://cloud.gbif.org/griis/resource?r=griis-india&v=1.6"
+    },
+    "corpusStatus": "known_invasive",
+    "regionalEvidence": [
+      {
+        "region": "Karnataka",
+        "risk": null,
+        "habit": "Tree",
+        "nativeRange": null,
+        "source": "Forest Survey of India ISFR 2023",
+        "year": 2023,
+        "sourceUrl": "https://fsi.nic.in/uploads/isfr2023/isfr_book_eng-vol-2_2023.pdf#page=176",
+        "estimatedExtentKm2": 251.84,
+        "note": "Estimated extent inside recorded forest area/green wash for the state; not district-specific"
+      }
+    ],
+    "lookalikes": [],
+    "humanConfirmed": false,
+    "approvedForUse": false,
+    "reviewStatus": "pending_human_confirmation"
+  }
+]
